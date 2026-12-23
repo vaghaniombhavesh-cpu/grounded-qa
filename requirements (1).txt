@@ -1,0 +1,5 @@
+numpy
+scikit-learn
+anthropic
+# optional, for --embedder st:
+# sentence-transformers
